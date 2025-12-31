@@ -1,0 +1,124 @@
+body {
+    font-family: "Acumin Pro", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #11750D;
+    text-align: center;
+    padding: 30px;
+
+}
+
+.containor {
+    background-color: aliceblue;
+    margin: auto;
+    width: 550px;
+    height: 90%;
+    padding: 50px 0px;
+}
+
+.containor h2 {
+    line-height: 0px;
+    margin-bottom: 50px;
+}
+
+.total {
+    background-color: #DCE6DC;
+    padding: 1px;
+    height: 110px;
+}
+
+.total h5 {
+    line-height: 0px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    font-size: larger;
+    margin-bottom: -25px;
+}
+
+.total h1 {
+    font-weight: 900;
+    font-size: xxx-large;
+}
+
+.total input {
+    line-height: 10px;
+    font-weight: 900;
+    font-size: xxx-large;
+    background-color: transparent;
+    border: none;
+    color: #11750D;
+    width: 200px;
+}
+
+.total input[type="number"]::-webkit-inner-spin-button,
+.total input[type="number"]::-webkit-outer-spin-button {
+    display: none;
+}
+
+
+.item {
+    padding: 15px 40px;
+}
+
+
+.amount,
+.tip {
+    display: flex;
+    justify-content: space-between;
+}
+
+.item input {
+    background-color: transparent;
+    border: none;
+    width: 100px;
+    font-size: larger;
+    font-weight: 700;
+    color: #11750D;
+}
+
+.item input:focus,
+.total input:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.item input[type="number"]::-webkit-inner-spin-button,
+.item input[type="number"]::-webkit-outer-spin-button {
+    display: none;
+}
+
+
+.amount h3:first-of-type,
+.tip h3:first-of-type {
+    color: #515152;
+    font-weight: 400;
+}
+
+.range {
+    position: relative;
+  margin: 0 auto 3rem;
+}
+
+.bubble {
+    position: absolute;
+    transform: translate(-50%);
+    transition: left 0.1s ease;
+}
+
+.slider {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 90%;
+    background: #d3d3d3;
+    outline: none;
+    height: 8px;
+    margin-top: 25px;
+}
+
+.slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    background: #11750D;
+    cursor: pointer;
+    border-radius: 50%;
+}
